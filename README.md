@@ -1,16 +1,19 @@
-## Hi there 👋
+# Eduardo Ferreira
 
-<!--
-**eduferreirax/eduferreirax** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity student focused on penetration testing.
 
-Here are some ideas to get you started:
+## Current Focus
+- HTB Academy
+- CPTS preparation
+- Python for automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python • Linux • Networking • Web Security
+
+## Currently Learning
+- Web exploitation
+- Privilege escalation
+- Active Directory attacks
+
+## Platforms
+HTB • TryHackMe • HackerOne (future)
