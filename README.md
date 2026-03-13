@@ -16,4 +16,4 @@ Python • Linux • Networking • Web Security
 - Active Directory attacks
 
 ## Platforms
-HTB • TryHackMe • HackerOne (future)
+HTB • Pentesterlab • HackingClub
