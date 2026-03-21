@@ -1,19 +1,32 @@
 # Eduardo Ferreira
 
-Cybersecurity student focused on penetration testing.
+Cybersecurity student focused on **Web Security, Application Security, and Bug Bounty**.
 
-## Current Focus
-- HTB Academy
-- CPTS preparation
+---
+
+## 🎯 Current Focus
+
+- Hack The Box Academy (CWES path)
+- PortSwigger Web Security Academy
+- Web exploitation & API security
 - Python for automation
 
-## Skills
-Python • Linux • Networking • Web Security
+---
 
-## Currently Learning
-- Web exploitation
-- Privilege escalation
-- Active Directory attacks
+## 🧠 Skills
 
-## Platforms
-HTB • Pentesterlab • HackingClub
+Python • Linux • HTTP • Web Security • Burp Suite • Fuzzing (ffuf)
+
+---
+
+## 📚 Currently Learning
+
+- Authentication & Authorization flaws
+- API Security & JWT attacks
+- Advanced web exploitation (SSRF, IDOR, XSS chaining)
+
+---
+
+## 🧪 Platforms
+
+Hack The Box • PortSwigger • PentesterLab • HackingClub
